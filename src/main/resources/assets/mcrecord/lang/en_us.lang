@@ -1,0 +1,7 @@
+# MC Record Mod - English Language File
+
+# Key Bindings
+key.category.mcrecord=MC Record
+key.mcrecord.toggle_recording=Toggle Input Recording
+key.mcrecord.toggle_screen_recording=Toggle Screen Recording
+key.mcrecord.open_gui=Open Recording Manager

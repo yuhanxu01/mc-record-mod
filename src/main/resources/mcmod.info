@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "mcrecord",
+    "name": "MC Record",
+    "description": "记录Minecraft游戏中的键盘鼠标操作和屏幕截图，支持数据导出和未来的回放功能。",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["MCRecord Team"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

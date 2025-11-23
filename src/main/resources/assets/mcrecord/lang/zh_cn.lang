@@ -1,0 +1,7 @@
+# MC Record Mod - 简体中文语言文件
+
+# 按键绑定
+key.category.mcrecord=MC 录制
+key.mcrecord.toggle_recording=切换输入录制
+key.mcrecord.toggle_screen_recording=切换屏幕录制
+key.mcrecord.open_gui=打开录制管理器
